@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            REGISTRATION FORM
+        </title>
+    </head>
+    <body>
+        <hr>
+        <form action="./thanku.html" method="" target="" name="REGISTRATIONFORM" align="center">
+            <label for="firstname">First Name: </label>
+            <input tye="text" id="firstname" maxlength="50" minlength="3"  placeholder="Enter your first name">
+            <br><br>
+            <label for="lastname">Last  Name: </label>
+            <input type="text" id="lastname" maxlength="50" minlength="3" placeholder="Enter your last name">
+            <br><br>
+            <label for="phonenum">Phone Number: </label>
+            <input type="tel" id="phonenum" maxlength="15" minlength="10" placeholder="Enter your phone number" required>
+            <br><br>
+            <label for="email">EMail: </label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <br><br>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" required>
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" required>
+            <br><br>
+            <label for="stream">Choose Stream: </label>
+            <select name="stream" id="stream" required>
+                <option value="arts">Arts</option>
+                <option value="pcm">PCM</option>
+                <option value="pcb">PCB</option>
+                <option value="commerce">Commerce</option>
+            </select>
+            <br><br>
+            <label for="password">Password: </label>
+            <input type="password" id="password" maxlength="30" minlength="5" placeholder="Enter Password" required>
+            <br><br>
+            <label for="hobbies">Hobbies: </label>  
+            <textarea rows="5" cols="50" id="hobbies" name="hobbies" placeholder="Enter your hobbies"></textarea>
+            <br><br>
+            <button>
+                <input type="submit">
+            </button>
+            <button>
+                <input type="reset">
+            </button>
+        </form>
+        <br><hr>
+        <center>
+            <p> &copy; 2025 </p>
+        </center>
+    </body>
+</html>
