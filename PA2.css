@@ -1,0 +1,35 @@
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* mobile: 1 per row */
+
+.item {
+    width: 100%;
+    padding: 8px;
+}
+
+.card {
+    background: rgb(230, 173, 173);
+    color: rgb(139, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 30px;
+    text-align: center;
+}
+
+@media (min-width: 600px) {
+
+    /* tablet: 2 per row */
+    .item {
+        width: 50%;
+    }
+}
+
+@media (min-width: 900px) {
+
+    /* desktop: 3 per row */
+    .item {
+        width: 33.33%;
+    }
+}
